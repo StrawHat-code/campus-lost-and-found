@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Report a found item · Campus Lost &amp; Found</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23F58F7C'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="module" src="/js/forms.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="/"><span class="brand-dot" aria-hidden="true"></span>Campus Lost &amp; Found</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/pages/browse.html">Browse</a>
+        <a href="/pages/report-lost.html">Report lost</a>
+        <a href="/pages/report-found.html" aria-current="page">Report found</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="container report-layout">
+        <div>
+          <div class="page-head">
+            <p class="eyebrow">Found something?</p>
+            <h1>Report a found item</h1>
+            <p class="lead">Thank you for looking out for someone. Describe what you found and where it is now.</p>
+          </div>
+
+          <div class="form-summary" id="form-summary" tabindex="-1" role="alert"></div>
+
+          <form class="panel" data-report-type="Found" novalidate>
+            <div class="form-grid">
+              <div class="field full" data-field="name">
+                <label for="name">Item name</label>
+                <input id="name" name="name" type="text" maxlength="80" placeholder="Black umbrella">
+                <span class="error-text" id="name-error" aria-live="polite"></span>
+              </div>
+
+              <div class="field full" data-field="category">
+                <label for="category">Category</label>
+                <select id="category" name="category">
+                  <option value="">Loading categories…</option>
+                </select>
+                <span class="error-text" id="category-error" aria-live="polite"></span>
+              </div>
+
+              <div class="field" data-field="date">
+                <label for="date">Date found</label>
+                <input id="date" name="date" type="date">
+                <span class="error-text" id="date-error" aria-live="polite"></span>
+              </div>
+
+              <div class="field full" data-field="location">
+                <label for="location">Where did you find it?</label>
+                <input id="location" name="location" type="text" maxlength="120" placeholder="Cafeteria entrance">
+                <span class="error-text" id="location-error" aria-live="polite"></span>
+              </div>
+
+              <div class="field full" data-field="description">
+                <label for="description">Description</label>
+                <textarea id="description" name="description" rows="4" maxlength="500" placeholder="Colour, brand, contents, condition"></textarea>
+                <span class="error-text" id="description-error" aria-live="polite"></span>
+              </div>
+
+              <div class="field full" data-field="contact">
+                <label for="contact">How can the owner reach you?</label>
+                <input id="contact" name="contact" type="text" maxlength="120" placeholder="Email or phone number">
+                <span class="error-text" id="contact-error" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Submit found report</button>
+            </div>
+          </form>
+
+          <div class="success-panel panel" id="success-panel" tabindex="-1">
+            <svg viewBox="0 0 150 120" aria-hidden="true" focusable="false">
+              <circle cx="75" cy="60" r="50" fill="var(--warm-coral)"/>
+              <path d="M52 62 l16 16 l30 -32" stroke="var(--charcoal)" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <h2>Report saved</h2>
+            <p data-success-text></p>
+            <div class="actions">
+              <a class="btn btn-primary" data-success-view href="/pages/browse.html">View this report</a>
+              <button type="button" class="btn btn-secondary" id="report-again">Report another</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="panel report-aside">
+          <h2 class="fieldset-title">Before you submit</h2>
+          <ul class="detail-list">
+            <li>Do not post valuable details, such as account numbers, that others could misuse.</li>
+            <li>Describe the item without over-sharing, so the owner can confirm it is theirs.</li>
+            <li>Record the status as Returned once the owner has it.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Campus Lost &amp; Found. Reports are saved by the campus server.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast info" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

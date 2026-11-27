@@ -1,0 +1,6 @@
+id,name,category,description,location,date,type,status,contact
+1,Black umbrella,Other,"Compact folding umbrella, black with a white stripe",Cafeteria entrance,2026-11-18,Found,Active,found.demo@example.edu
+2,Silver laptop charger,Electronics,65 W USB-C charger with a white cable,Engineering Building room 301,2026-11-19,Lost,Active,lost.demo@example.edu
+3,Student card,ID Card,Plastic card with a photo,Main gate,2026-11-20,Found,Returned,found.demo@example.edu
+4,Green notebook,Books and Notes,"Spiral-bound lecture notes, no name written inside",Library second floor,2026-11-21,Lost,Closed,lost.demo@example.edu
+5,Grey hoodie size M,Clothing,Grey hoodie with a small logo on the left sleeve,Gym changing room,2026-11-24,Lost,Active,lost.demo@example.edu

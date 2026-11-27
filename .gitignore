@@ -1,0 +1,19 @@
+# Build output
+build/
+cmake-build-*/
+
+# Temporary files created by the storage layer
+*.tmp
+
+# Editor and OS files
+.DS_Store
+.vscode/
+.idea/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local submitted reports and data
+/data/items.csv

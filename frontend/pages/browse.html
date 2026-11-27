@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browse reports · Campus Lost &amp; Found</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23F58F7C'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="module" src="/js/browse.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="/"><span class="brand-dot" aria-hidden="true"></span>Campus Lost &amp; Found</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/pages/browse.html" aria-current="page">Browse</a>
+        <a href="/pages/report-lost.html">Report lost</a>
+        <a href="/pages/report-found.html">Report found</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <div class="page-head">
+          <p class="eyebrow">Browse</p>
+          <h1>Find a report</h1>
+          <p class="lead">Search by keyword, or narrow the list by category, type, or status.</p>
+        </div>
+
+        <form class="panel" id="search-form" role="search" aria-label="Search reports">
+          <div class="search-box">
+            <label for="keyword">Keyword</label>
+            <div class="search-input-wrap">
+              <input id="keyword" name="keyword" type="search" autocomplete="off" placeholder="Try “backpack”">
+            </div>
+          </div>
+
+          <div class="filter-bar">
+            <div class="filter-group">
+              <label for="category">Category</label>
+              <select id="category" name="category">
+                <option value="">All categories</option>
+              </select>
+            </div>
+
+            <fieldset class="filter-group filter-type">
+              <legend>Type</legend>
+              <div class="segmented">
+                <input type="radio" id="type-all" name="type" value="" checked>
+                <label for="type-all">All</label>
+                <input type="radio" id="type-lost" name="type" value="Lost">
+                <label for="type-lost">Lost</label>
+                <input type="radio" id="type-found" name="type" value="Found">
+                <label for="type-found">Found</label>
+              </div>
+            </fieldset>
+
+            <div class="filter-group">
+              <label for="status">Status</label>
+              <select id="status" name="status">
+                <option value="">Any status</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="results-meta">
+            <p id="results-count" aria-live="polite"></p>
+            <button type="button" class="btn btn-ghost btn-small" id="clear-filters">Clear filters</button>
+          </div>
+        </form>
+
+        <div class="state-box" id="results-state" hidden></div>
+        <ul class="item-grid" id="results-grid" aria-live="polite"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Campus Lost &amp; Found. Reports are saved by the campus server.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast info" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
