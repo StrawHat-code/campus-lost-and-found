@@ -345,7 +345,7 @@ The verified macOS run used Playwright's Chromium executable:
 CHROME_PATH="$(python -c 'from playwright.sync_api import sync_playwright; p = sync_playwright().start(); print(p.chromium.executable_path); p.stop()')" python tests/browser_test.py
 ```
 
-See `TESTING.md` for the full testing records and details of what each test checks.
+See `docs/TESTING.md` for the full testing records and details of what each test checks.
 
 ## Known limitations
 
@@ -380,4 +380,4 @@ See `TESTING.md` for the full testing records and details of what each test chec
 
 The Linux and macOS automated test runs each passed 464 of 464 checks. Docker was also built and tested locally, and the deployed application was verified using Render and Supabase.
 
-See `TESTING.md` for the detailed test records.
+See `docs/TESTING.md` for the detailed test records.
