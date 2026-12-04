@@ -1,10 +1,7 @@
 // storage.h
-// Array-based record storage with CSV persistence.
-//
-// Records live in a fixed-size array (Item items_[MAX_ITEMS]). Every change
-// is written to the CSV file immediately. The file is written to a temporary
-// copy first and then renamed over the real file, so a crash in the middle of
-// a save cannot leave a half-written data file behind.
+// ItemStore manages the application's item records.
+// It supports storing and retrieving items using either
+// local CSV files or a PostgreSQL database.
 
 #ifndef CAMPUS_LOST_FOUND_STORAGE_H
 #define CAMPUS_LOST_FOUND_STORAGE_H
