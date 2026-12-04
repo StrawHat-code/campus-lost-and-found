@@ -121,7 +121,7 @@ bool sendStoreError(httplib::Response& res, StoreStatus status,
             sendError(res, 404, "Record not found.", problems);
             return true;
         case StoreStatus::SaveFailed:
-            sendError(res, 500, "The record could not be saved to disk.", problems);
+            sendError(res, 500, "The record could not be saved.", problems);
             return true;
         case StoreStatus::NotLoaded:
             sendError(res, 500, "Storage is not available.", problems);
