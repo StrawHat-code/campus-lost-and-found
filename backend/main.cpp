@@ -9,8 +9,6 @@
 //
 // The same server process serves the website (frontend-dir at "/") and the
 // API (under "/api/"), so no CORS setup is needed.
-// The server listens only on 127.0.0.1 (this computer). The PRD has no user
-// accounts or authentication, so the API is not exposed to the network.
 
 #include <cstdlib>
 #include <filesystem>
