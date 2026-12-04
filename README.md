@@ -175,7 +175,7 @@ The `TZ=Asia/Tashkent` setting makes date validation use the Tashkent time zone.
 
 When `DATABASE_URL` is not configured, the application uses CSV storage.
 
-The default file, `data/items.csv`, contains only a header row in the clean project copy. The server should therefore start with no reports.
+On first startup, if data/items.csv does not exist, the application creates it automatically with the required CSV header. The server should therefore start with no reports.
 
 To use the demonstration data:
 
