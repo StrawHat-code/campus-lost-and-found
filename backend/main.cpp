@@ -9,6 +9,9 @@
 //
 // The same server process serves the website (frontend-dir at "/") and the
 // API (under "/api/"), so no CORS setup is needed.
+//
+// Listen on all network interfaces so the application can accept
+// connections from external clients and hosting platforms.
 
 #include <cstdlib>
 #include <filesystem>
